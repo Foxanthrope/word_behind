@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "app.foxanthrope.word_behind",
+  "name": "Word Behind",
+  "version": "0.1.0",
+  "api_version": "27.14.0",
+  "description": "A party word game for both displays: the team sees the word on the back, the guesser at the front doesn't.",
+  "author": "Foxanthrope",
+  "heap_size_kib": 192
+}

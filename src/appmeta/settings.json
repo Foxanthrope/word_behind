@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "language": {
+      "type": "enum",
+      "label": "Language of the words",
+      "default": "en",
+      "options": [
+        { "value": "en", "label": "English" },
+        { "value": "fr", "label": "Francais" },
+        { "value": "es", "label": "Espanol" },
+        { "value": "de", "label": "Deutsch" },
+        { "value": "it", "label": "Italiano" }
+      ]
+    },
+    "seconds": {
+      "type": "enum",
+      "label": "Round length",
+      "default": "60",
+      "options": [
+        { "value": "30", "label": "30 seconds" },
+        { "value": "60", "label": "1 minute" },
+        { "value": "90", "label": "1 minute 30" },
+        { "value": "120", "label": "2 minutes" }
+      ]
+    }
+  }
+}
